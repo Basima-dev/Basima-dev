@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Princewill Obasi (Basima)
+# I'm Princewill Obasi (Basima)
 
 **DevOps & Backend Engineer** | Turning code into reliable, deployable systems with Docker, Linux, and automation.
 
 ---
 
-## ⚙️ What I Focus On
+##  What I Focus On
 
 - Containerizing applications with **Docker & Docker Compose**
 - Building reproducible dev environments
@@ -14,7 +14,7 @@
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 **Core:**
 - Docker • Docker Compose
@@ -32,7 +32,7 @@
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 - **[Dockerized Python Dev Environment](link-to-repo)** — Reproducible setup with non-root user & Compose
 - **[Flask App in Docker](https://github.com/Basima-dev/todo-app-flask-reactjs)** — Production-ready container with security best practices
@@ -40,7 +40,7 @@
 
 ---
 
-## 🌱 Currently Leveling Up
+##  Currently Leveling Up
 
 - Advanced CI/CD & Infrastructure as Code
 - AWS deployment workflows
@@ -48,7 +48,7 @@
 
 ---
 
-## 📫 Connect & Collaborate
+##  Connect & Collaborate
 
 - **LinkedIn**: [Princewill Obasi](https://www.linkedin.com/in/princewill-obasi-0ab2791b4)
 - **Email**: [obasiprincewill@yahoo.com](obasiprincewill@yahoo.com)
